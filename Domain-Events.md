@@ -2,14 +2,14 @@
 
 ## Group
 
-* GroupAdded
-* GroupUpdated
+* GroupAdded :heavy_check_mark:
+* GroupUpdated :heavy_check_mark:
 * (GroupDeleted)
 
 ## Idea
 
-* IdeaAdded
-* IdeaEdited
+* IdeaAdded :heavy_check_mark:
+* IdeaUpdated
 * IdeaApproved
 * IDeaRejected
 * IdeaVoted
@@ -18,5 +18,5 @@
 
 ## Comment
 
-* CommentAdded
+* CommentAdded :heavy_check_mark:
 * (CommentDeleted)
