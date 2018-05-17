@@ -2,13 +2,13 @@
 
 ## Group
 
-* [ ] GroupAdded
-* [ ] GroupUpdated
+* [x] GroupAdded
+* [x] GroupUpdated
 * [ ] (GroupDeleted)
 
 ## Idea
 
-* [ ] IdeaAdded
+* [x] IdeaAdded
 * [ ] IdeaUpdated
 * [ ] IdeaApproved
 * [ ] IDeaRejected
@@ -18,5 +18,5 @@
 
 ## Comment
 
-* [ ] CommentAdded
+* [x] CommentAdded
 * [ ] (CommentDeleted)
